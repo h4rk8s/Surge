@@ -1,6 +1,6 @@
 {
   "mode": "aggressive",
-  "generated_at": "2026-11-30T08:41:46+00:00",
+  "generated_at": "2026-11-30T14:42:04+00:00",
   "repo_seed_files": [
     "Custom/ChatGPT.refined.list",
     "Custom/GoogleAI.refined.list",
@@ -59,7 +59,7 @@
       "source_name": "sukka_ai",
       "source_kind": "upstream",
       "raw_count": "61",
-      "signal": "2026-11-30T05:51:43.355Z"
+      "signal": "2026-11-30T09:44:05.908Z"
     },
     "metacubex_ai_bundle": {
       "source_name": "metacubex_ai_bundle",

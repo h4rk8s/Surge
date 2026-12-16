@@ -1,6 +1,6 @@
 {
   "mode": "aggressive",
-  "generated_at": "2026-12-16T15:06:48+00:00",
+  "generated_at": "2026-12-16T21:07:07+00:00",
   "repo_seed_files": [
     "Custom/ChatGPT.refined.list",
     "Custom/GoogleAI.refined.list",
@@ -64,7 +64,7 @@
     "metacubex_ai_bundle": {
       "source_name": "metacubex_ai_bundle",
       "source_kind": "upstream",
-      "raw_count": "239",
+      "raw_count": "241",
       "signal": ""
     },
     "dustinwin_ai": {
@@ -170,21 +170,21 @@
     ]
   },
   "counts": {
-    "openai.strict.list": 70,
+    "openai.strict.list": 71,
     "google_ai.strict.list": 59,
     "anthropic.strict.list": 25,
     "grok_x.strict.list": 42,
     "perplexity.strict.list": 5,
     "other_ai.strict.list": 48,
-    "ai_bundle.strict.list": 248
+    "ai_bundle.strict.list": 249
   },
   "hashes": {
-    "openai.strict.list": "76d94695a9ce91d70aed9cdd732ffc5b1c8af5a29f17be9e46af266b78dbae60",
+    "openai.strict.list": "26541c9ab97f26a56c5c4b984b1ab63ffb17301691c75aafdc98635302122f9c",
     "google_ai.strict.list": "f2ea6f37f19d1e828a0c408a0e6ae815237f748b11d43114b5c2cec944303f96",
     "anthropic.strict.list": "0f3c5d291f930c0d2b8edba403a063138f186c4977a00ad81c61651b2c23a486",
     "grok_x.strict.list": "0f2cb8e114c583b5717117759e3364db569a35e14eb797b0327f7794b8f64475",
     "perplexity.strict.list": "037a704fdd473c18cab9cdde6b72f96072c7e88f993a939fdea684e09c6de93b",
     "other_ai.strict.list": "9f9a5b2c4b966e0b1cccdd87ded9e2d87c46b33ca79def8aa05706c14d2240a6",
-    "ai_bundle.strict.list": "f8f38d64afa80d05a1fc79ffb1a64eba16ecbd76692b5368bf11dc7fd4e361d4"
+    "ai_bundle.strict.list": "dde72e442055133ebcd51956113b86acd4cfdd6d4eccb6e7222f479213affe35"
   }
 }

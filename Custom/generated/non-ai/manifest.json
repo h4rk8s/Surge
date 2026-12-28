@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:29:38+00:00",
+  "generated_at": "2026-12-28T03:30:41+00:00",
   "mirrors": {
     "AdGuard.list": [
       "https://raw.githubusercontent.com/chenyk1219/surge/release/adg.list"
@@ -124,7 +124,7 @@
       "source_name": "non_ai__Hijacking.list",
       "source_kind": "upstream",
       "raw_count": "228",
-      "signal": "2025-06-06 09:15:02"
+      "signal": "2025-06-17T07:19:38Z"
     },
     "non_ai__BlockHttpDNS.list": {
       "source_name": "non_ai__BlockHttpDNS.list",
